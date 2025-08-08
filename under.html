@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        body{
+            background-color: aqua;
+            font-size:15px;
+            border: 1px solid black;
+
+        }
+    </style>
+    
+</head>
+<body>
+    <h2 style="color:red;">YOU ARE UNDERWEIGHT!!! </h2>
+    <p id="u"><b>Your BMI is:</b></p>
+    <pre>
+<b>🔍 Meaning:</b>
+<ul>
+<li>You weigh less than what is considered healthy for your height.</li>
+<li>Can be a sign of malnutrition, vitamin deficiencies, or underlying health issues.</li>
+</ul>
+<b>🚑 Health Risks:</b>
+<ul>
+    <li>Weak immunity</li>
+    <li>Fatigue and low energy</li>
+    <li>Osteoporosis</li>
+    <li>Fertility issues</li>
+</ul>
+<b>✅ Steps to Control:</b>
+<ul>
+    <li><strong>Caloric Intake:</strong>  Eat more calories than you burn, focusing on healthy fats and proteins.</li>
+    <li><strong>Frequent Meals: </strong>Eat 5–6 small meals per day instead of 2–3 large ones.</li>
+    <li><strong>Nutrient-Dense Foods:</strong> Include nuts, dairy, whole grains, avocados, and eggs.</li>
+    <li><strong>Strength Training:</strong> Exercise to build muscle mass.</li>
+    <li><strong> for Medical Issues:</strong> Rule out conditions like thyroid problems, eating disorders, or digestive disorders.</li>
+</ul>
+<b>For more details visit <a href="https://en.wikipedia.org/wiki/Body_mass_index" target="_blank">bmi</a> </b>  
+</pre>
+<script>
+        document.getElementById('u').innerHTML+=localStorage.getItem("bmi");
+</script>
+</body>
+</html>

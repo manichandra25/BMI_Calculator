@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overweight BMI</title>
+    <style>
+        body {
+            background-color: lightyellow;
+            font-size: 15px;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="color:orange;">YOU ARE OVERWEIGHT ⚠️</h2>
+    <p id="u"><b>Your BMI is:</b></p>
+    <pre>
+<b>🔍 Meaning:</b>
+<ul>
+<li>You weigh more than what is considered healthy, but not yet obese.</li>
+<li>This stage may indicate increased risk of chronic conditions.</li>
+</ul>
+<b>🚑 Health Risks:</b>
+<ul>
+<li>Higher risk of high blood pressure, type 2 diabetes</li>
+<li>Joint pain, sleep problems</li>
+<li>Fatty liver disease</li>
+</ul>
+<b>✅ Steps to Control:</b>
+<ul>
+<li><strong>Healthy Diet:</strong> Reduce sugar and processed food intake. Eat more vegetables and lean proteins.</li>
+<li><strong>Physical Activity:</strong> Walk, swim, cycle — aim for 30 minutes/day.</li>
+<li><strong>Track Progress:</strong> Use apps to track calories and weight.</li>
+<li><strong>Mindful Eating:</strong> Eat slowly and avoid distractions during meals.</li>
+<li><strong>Professional Support:</strong> A nutritionist or trainer can help with goals.</li>
+</ul>
+<b>For more details visit <a href="https://en.wikipedia.org/wiki/Body_mass_index">bmi</a> </b>  
+</pre>
+<script>
+        document.getElementById('u').innerHTML+=localStorage.getItem("bmi");
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Normal BMI</title>
+    <style>
+        body {
+            background-color: lightgreen;
+            font-size: 15px;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="color:green;">YOU ARE IN A HEALTHY RANGE! 🎉</h2>
+    <p id="u"><b>Your BMI is:</b></p>
+    <pre>
+<b>🔍 Meaning:</b>
+<ul>
+<li>You are within the ideal weight range for your height.</li>
+<li>Associated with the lowest risk of weight-related health problems.</li>
+</ul>
+<b>🚑 Health Benefits:</b>
+<ul>
+<li>Lower risk of heart disease, diabetes, and joint issues</li>
+<li>Better energy levels and mood</li>
+</ul>
+<b>✅ Steps to Maintain:</b>
+<ul>
+<li><strong>Balanced Diet:</strong> Include vegetables, fruits, whole grains, lean proteins, and healthy fats.</li>
+<li><strong>Exercise Regularly:</strong> At least 150 minutes of moderate aerobic activity per week.</li>
+<li><strong>Hydration:</strong> Drink plenty of water daily.</li>
+<li><strong>Portion Control:</strong> Avoid overeating.</li>
+<li><strong>Healthy Lifestyle:</strong> Get enough sleep, manage stress, and stay active.</li>
+</ul>
+<b>For more details visit <a href="https://en.wikipedia.org/wiki/Body_mass_index">bmi</a> </b>  
+</pre>
+<script>
+        document.getElementById('u').innerHTML+=localStorage.getItem("bmi");
+</script>
+</body>
+</html>

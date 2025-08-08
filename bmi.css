@@ -1,0 +1,53 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serifx;
+    background: linear-gradient(135deg, #d4fc79, #96e6a1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.f {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(170, 26, 26, 0.2);
+    width:320px;
+    padding:30px 25px;
+    text-align:center;
+}
+
+.f h2 {
+    color: #ff4d4d;
+    margin-bottom: 20px;
+}
+
+input[type="number"] {
+    width: 90%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #28a745;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+#res {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #333;
+}

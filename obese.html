@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obese Class I</title>
+    <style>
+        body {
+            background-color: lightcoral;
+            font-size: 15px;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="color:red;">YOU ARE IN THE OBESE RANGE - CLASS I 🔴</h2>
+    <p id="u"><b>Your BMI is:</b></p>
+    <pre>
+<b>🔍 Meaning:</b>
+<ul>
+<li>First stage of obesity. Extra weight is now affecting your health directly.</li>
+</ul>
+<b>🚑 Health Risks:</b>
+<ul>
+<li>Heart disease, diabetes</li>
+<li>High blood pressure, joint strain</li>
+<li>Sleep apnea</li>
+</ul>
+<b>✅ Steps to Control:</b>
+<ul>
+<li><strong>Calorie Deficit:</strong> Consume fewer calories than you burn daily.</li>
+<li><strong>Exercise Routine:</strong> Include cardio (walking/jogging) and resistance training.</li>
+<li><strong>Balanced Meals:</strong> Eat high-protein, low-carb meals with plenty of veggies.</li>
+<li><strong>Health Checkups:</strong> Monitor sugar, BP, cholesterol regularly.</li>
+<li><strong>Behavioral Therapy:</strong> Seek help for emotional eating or lifestyle triggers.</li>
+</ul>
+<b>For more details visit <a href="https://en.wikipedia.org/wiki/Body_mass_index">bmi</a> </b>  
+</pre>
+<script>
+        document.getElementById('u').innerHTML+=localStorage.getItem("bmi");
+</script>
+</body>
+</html>
